@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Expense Tracker</h1>
+
+    <!-- Balance -->
+    <div class="balance">
+      <h2>Your Balance: <span id="balance">0</span></h2>
+    </div>
+
+    <!-- Income & Expense -->
+    <div class="income-expense">
+      <div>Income: <span id="income">0</span></div>
+      <div>Expense: <span id="expense">0</span></div>
+    </div>
+
+    <!-- Transaction Form -->
+    <form id="transaction-form">
+      <input type="text" id="description" placeholder="Enter Description" required>
+      <input type="number" id="amount" placeholder="Enter Amount" required>
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <!-- Transaction History -->
+    <h3>Transaction History</h3>
+    <ul id="transaction-list"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
